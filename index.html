@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Chanduu ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3, #c084fc);
+    overflow: hidden;
+    color: white;
+}
+
+.card {
+    width: 90%;
+    max-width: 380px;
+    padding: 35px 22px;
+    text-align: center;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 40px #7b245655;
+}
+
+.heart {
+    font-size: 75px;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.2); }
+}
+
+h1 {
+    font-size: 32px;
+}
+
+p {
+    line-height: 1.7;
+    font-size: 17px;
+}
+
+button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: #ff4081;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#surprise {
+    display: none;
+    margin-top: 25px;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.floating {
+    position: absolute;
+    bottom: -40px;
+    animation: floatUp 7s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="heart">❤️</div>
+
+    <h1>Hey Chanduu! 🌸</h1>
+
+    <p>
+        Someone has created a little surprise
+        specially for you.
+    </p>
+
+    <button onclick="showLove()">
+        Open Your Surprise 💌
+    </button>
+
+    <div id="surprise">
+        <h2>Dear Chanduu 🥹❤️</h2>
+
+        <p>
+            Your smile makes ordinary days
+            feel special. 🌷
+
+            Keep smiling, keep shining,
+            and never forget how special you are.
+        </p>
+
+        <h2>Lots of Love ❤️</h2>
+        <h3>From Aryan 💖</h3>
+    </div>
+</div>
+
+<script>
+function showLove() {
+    document.getElementById("surprise").style.display = "block";
+
+    for (let i = 0; i < 20; i++) {
+        let heart = document.createElement("div");
+        heart.className = "floating";
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDelay = Math.random() * 2 + "s";
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 8000);
+    }
+}
+</script>
+
+</body>
+</html>

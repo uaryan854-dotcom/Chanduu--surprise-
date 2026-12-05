@@ -1,42 +1,38 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chanduu ❤️ Aryan</title>
+<title>Chanduu ❤️ By Aryan</title>
 
 <style>
 *{box-sizing:border-box}
 
 body{
  margin:0;
- min-height:100vh;
- font-family:Georgia,serif;
+ background:linear-gradient(135deg,#190b24,#842653,#ff789f);
  color:white;
+ font-family:Arial,sans-serif;
  text-align:center;
- background:linear-gradient(145deg,#190b24,#681b50,#c13d75);
+ min-height:100vh;
  overflow-x:hidden;
 }
 
 .container{
- padding:35px 20px;
- max-width:480px;
+ max-width:450px;
  margin:auto;
+ padding:25px 18px;
 }
 
 .card{
- background:#ffffff18;
- border:1px solid #ffffff40;
- border-radius:28px;
- padding:30px 20px;
- backdrop-filter:blur(12px);
- box-shadow:0 15px 45px #0004;
- margin-top:35px;
-}
-
-h1{
- font-size:36px;
- color:#ffd6e8;
+ margin:25px 0;
+ padding:28px 20px;
+ border-radius:25px;
+ background:#ffffff20;
+ border:1px solid #ffffff55;
+ box-shadow:0 10px 35px #0003;
+ backdrop-filter:blur(10px);
 }
 
 .heart{
@@ -48,51 +44,56 @@ h1{
  50%{transform:scale(1.2)}
 }
 
+h1{color:#ffe0ed;font-size:34px}
+
 p{
- line-height:1.8;
  font-size:17px;
+ line-height:1.8;
 }
 
 button{
- border:0;
- border-radius:30px;
- padding:14px 22px;
- margin:10px 4px;
  background:#ffe1ed;
- color:#8c2858;
+ color:#a32c60;
+ border:0;
+ padding:14px 24px;
+ border-radius:30px;
  font-size:16px;
  font-weight:bold;
+ margin:10px;
  cursor:pointer;
 }
 
-button:active{transform:scale(.96)}
-
 #letter{
  display:none;
- animation:show 1s ease;
- margin-top:25px;
+ animation:appear 1s;
 }
 
-@keyframes show{
+@keyframes appear{
  from{opacity:0;transform:translateY(20px)}
  to{opacity:1;transform:translateY(0)}
 }
 
+.photo{
+ height:230px;
+ border:2px dashed #ffe1ed;
+ border-radius:20px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-size:18px;
+ color:#ffe1ed;
+ padding:15px;
+}
+
 .floating{
  position:fixed;
- bottom:-40px;
- animation:rise 7s linear forwards;
+ bottom:-30px;
+ animation:rise 6s linear forwards;
  pointer-events:none;
- z-index:-1;
 }
 
 @keyframes rise{
- to{transform:translateY(-110vh) rotate(360deg);opacity:0}
-}
-
-.footer{
- margin-top:40px;
- color:#ffd6e8;
+ to{transform:translateY(-110vh);opacity:0}
 }
 </style>
 </head>
@@ -102,53 +103,55 @@ button:active{transform:scale(.96)}
 <div class="container">
 
 <div class="card">
-
 <div class="heart">❤️</div>
-
-<h1>Hey Chanduu!</h1>
+<h1> mera bachha!</h1>
 
 <p>
-A little corner of the internet,
-created specially for you. 🌷
+i  made a little surprise
+just for you. 🌸
 </p>
 
-<p>Are you ready for your surprise?</p>
-
 <button onclick="openLetter()">
-Open Your Love Letter 💌
+Open Your Surprise 💌
 </button>
 
 <div id="letter">
 <h2>Dear Chanduu 🥹</h2>
-
 <p>
-You make ordinary moments feel special.
-Your smile brings happiness to my days.
+tum meri jindgi ki sabse bdi achivement ho maine kabhi socha nhi tha ki tumhri jaise ladki mere ko mile gi ,tum itna pyr krti ho maine kabhi sapne me bhi nhi socha tha itna ki koi mere se itna pyr bhi krega 
+ ,mai tumhe kabhi bhi heart nhi krna cahahta but fir bhi meri kuch harkto ki vjh se tumko rona pad jata hai uske liye i really really sorry 😔 
+ bachhi mai syad kisi se itna pyr nhi krta jitna tumse ho gya haii ,
+ bas tum meri bataon per itna mat roya karo pls mujhe bhut bura lagta haii tum puchti ho na ki reply kyu nhi dete mujhe bhut khud pe gussa ata haii is liye reply nhi deta bakkki
+ tumko pta haii aaj mai coding itne din aw sikh rha hu website banna sikh rha hu aaj pehli bar maine website banaya aur wo bhi ye jo tum abhi dekh rhi ho ye ek web site hai ispe jo bhi upload krunga wo sab dekh dkte haii 
+ link share krne per isko sab sekh skte haii 
+ bakki 
+ i really really love you mera bachha 
 
-I just want you to know that
-you are truly special to me.
-
-Keep smiling and keep shining! 🌸
+You are truly special to me. ❤️
 </p>
-
-<h2>❤️ Always Special ❤️</h2>
+<h2>Lots of Love 💗</h2>
 <h3>Yours, Aryan</h3>
 </div>
-
 </div>
 
 <div class="card">
-<h2>One Little Question 💗</h2>
+<h2>Our Beautiful Memories 📸</h2>
+<div class="photo">
+Our favourite photo will be here ❤️
+</div>
+<p>A little memory, a lot of happiness.</p>
+</div>
+
+<div class="card">
+<h2>A Little Question 💕</h2>
 <p>Do you know how special you are?</p>
-<button onclick="alert('Very, very special! ❤️')">
-Tell Me!
+<button onclick="alert('More special than words can explain! ❤️')">
+Click to know 💖
 </button>
 </div>
 
-<div class="footer">
-<p>Made with love by Aryan ❤️</p>
-<p>For Chanduu 🌙</p>
-</div>
+<h3>Made with ❤️ by Aryan</h3>
+<p>Especially for Chanduu 🌙</p>
 
 </div>
 
@@ -156,14 +159,13 @@ Tell Me!
 function openLetter(){
  document.getElementById("letter").style.display="block";
 
- for(let i=0;i<30;i++){
+ for(let i=0;i<25;i++){
   let h=document.createElement("div");
   h.className="floating";
-  h.innerHTML=["❤️","💕","💗","✨"][i%4];
+  h.innerHTML="❤️";
   h.style.left=Math.random()*100+"vw";
-  h.style.animationDelay=Math.random()*3+"s";
   document.body.appendChild(h);
-  setTimeout(()=>h.remove(),8000);
+  setTimeout(()=>h.remove(),6000);
  }
 }
 </script>

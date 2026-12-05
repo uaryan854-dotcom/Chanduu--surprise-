@@ -1,141 +1,170 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Chanduu ❤️</title>
+<title>Chanduu ❤️ Aryan</title>
 
 <style>
-* {
-    box-sizing: border-box;
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ min-height:100vh;
+ font-family:Georgia,serif;
+ color:white;
+ text-align:center;
+ background:linear-gradient(145deg,#190b24,#681b50,#c13d75);
+ overflow-x:hidden;
 }
 
-body {
-    margin: 0;
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #ff758c, #ff7eb3, #c084fc);
-    overflow: hidden;
-    color: white;
+.container{
+ padding:35px 20px;
+ max-width:480px;
+ margin:auto;
 }
 
-.card {
-    width: 90%;
-    max-width: 380px;
-    padding: 35px 22px;
-    text-align: center;
-    border-radius: 25px;
-    background: rgba(255,255,255,0.2);
-    backdrop-filter: blur(12px);
-    box-shadow: 0 10px 40px #7b245655;
+.card{
+ background:#ffffff18;
+ border:1px solid #ffffff40;
+ border-radius:28px;
+ padding:30px 20px;
+ backdrop-filter:blur(12px);
+ box-shadow:0 15px 45px #0004;
+ margin-top:35px;
 }
 
-.heart {
-    font-size: 75px;
-    animation: beat 1s infinite;
+h1{
+ font-size:36px;
+ color:#ffd6e8;
 }
 
-@keyframes beat {
-    50% { transform: scale(1.2); }
+.heart{
+ font-size:75px;
+ animation:beat 1s infinite;
 }
 
-h1 {
-    font-size: 32px;
+@keyframes beat{
+ 50%{transform:scale(1.2)}
 }
 
-p {
-    line-height: 1.7;
-    font-size: 17px;
+p{
+ line-height:1.8;
+ font-size:17px;
 }
 
-button {
-    padding: 14px 25px;
-    border: none;
-    border-radius: 30px;
-    background: white;
-    color: #ff4081;
-    font-size: 17px;
-    font-weight: bold;
-    cursor: pointer;
+button{
+ border:0;
+ border-radius:30px;
+ padding:14px 22px;
+ margin:10px 4px;
+ background:#ffe1ed;
+ color:#8c2858;
+ font-size:16px;
+ font-weight:bold;
+ cursor:pointer;
 }
 
-#surprise {
-    display: none;
-    margin-top: 25px;
-    animation: appear 1s ease;
+button:active{transform:scale(.96)}
+
+#letter{
+ display:none;
+ animation:show 1s ease;
+ margin-top:25px;
 }
 
-@keyframes appear {
-    from { opacity: 0; transform: translateY(15px); }
-    to { opacity: 1; transform: translateY(0); }
+@keyframes show{
+ from{opacity:0;transform:translateY(20px)}
+ to{opacity:1;transform:translateY(0)}
 }
 
-.floating {
-    position: absolute;
-    bottom: -40px;
-    animation: floatUp 7s linear infinite;
-    pointer-events: none;
+.floating{
+ position:fixed;
+ bottom:-40px;
+ animation:rise 7s linear forwards;
+ pointer-events:none;
+ z-index:-1;
 }
 
-@keyframes floatUp {
-    to {
-        transform: translateY(-110vh) rotate(360deg);
-        opacity: 0;
-    }
+@keyframes rise{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+.footer{
+ margin-top:40px;
+ color:#ffd6e8;
 }
 </style>
 </head>
 
 <body>
 
+<div class="container">
+
 <div class="card">
-    <div class="heart">❤️</div>
 
-    <h1>Hey Chanduu! 🌸</h1>
+<div class="heart">❤️</div>
 
-    <p>
-        Someone has created a little surprise
-        specially for you.
-    </p>
+<h1>Hey Chanduu!</h1>
 
-    <button onclick="showLove()">
-        Open Your Surprise 💌
-    </button>
+<p>
+A little corner of the internet,
+created specially for you. 🌷
+</p>
 
-    <div id="surprise">
-        <h2>Dear Chanduu 🥹❤️</h2>
+<p>Are you ready for your surprise?</p>
 
-        <p>
-            Your smile makes ordinary days
-            feel special. 🌷
+<button onclick="openLetter()">
+Open Your Love Letter 💌
+</button>
 
-            Keep smiling, keep shining,
-            and never forget how special you are.
-        </p>
+<div id="letter">
+<h2>Dear Chanduu 🥹</h2>
 
-        <h2>Lots of Love ❤️</h2>
-        <h3>From Aryan 💖</h3>
-    </div>
+<p>
+You make ordinary moments feel special.
+Your smile brings happiness to my days.
+
+I just want you to know that
+you are truly special to me.
+
+Keep smiling and keep shining! 🌸
+</p>
+
+<h2>❤️ Always Special ❤️</h2>
+<h3>Yours, Aryan</h3>
+</div>
+
+</div>
+
+<div class="card">
+<h2>One Little Question 💗</h2>
+<p>Do you know how special you are?</p>
+<button onclick="alert('Very, very special! ❤️')">
+Tell Me!
+</button>
+</div>
+
+<div class="footer">
+<p>Made with love by Aryan ❤️</p>
+<p>For Chanduu 🌙</p>
+</div>
+
 </div>
 
 <script>
-function showLove() {
-    document.getElementById("surprise").style.display = "block";
+function openLetter(){
+ document.getElementById("letter").style.display="block";
 
-    for (let i = 0; i < 20; i++) {
-        let heart = document.createElement("div");
-        heart.className = "floating";
-        heart.innerHTML = "❤️";
-        heart.style.left = Math.random() * 100 + "vw";
-        heart.style.animationDelay = Math.random() * 2 + "s";
-        document.body.appendChild(heart);
-
-        setTimeout(() => heart.remove(), 8000);
-    }
+ for(let i=0;i<30;i++){
+  let h=document.createElement("div");
+  h.className="floating";
+  h.innerHTML=["❤️","💕","💗","✨"][i%4];
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDelay=Math.random()*3+"s";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),8000);
+ }
 }
 </script>
 
